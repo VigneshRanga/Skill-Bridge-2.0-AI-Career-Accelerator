@@ -1,0 +1,21 @@
+# Ignore the Secrets File
+secrets.env
+*.env
+
+# Ignore VS Code Settings (Contains launch.json with passwords)
+.vscode/
+*.code-workspace
+
+# Ignore IntelliJ Settings
+.idea/
+*.iml
+
+# Ignore Build Output
+target/
+out/
+build/
+dist/
+node_modules/
+uploads/
+# Ignore Logs
+*.log
