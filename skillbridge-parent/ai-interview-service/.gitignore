@@ -31,3 +31,25 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Environment Variables & Secrets ###
+.env
+.env.local
+.env.*.local
+.env.*.example
+.properties.local
+application-local.properties
+application-*.local.properties
+
+### IDE Generated Files ###
+*.swp
+*.swo
+*~
+.DS_Store
+
+### Sensitive Files ###
+secrets/
+.aws/
+.credentials
+*.pem
+*.key
